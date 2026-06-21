@@ -1,0 +1,49 @@
+{
+  "name": "@monotype/module-wfg-service",
+  "version": "1.0.8",
+  "description": "Web font generation programmatic library",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "files": [
+    "lib/",
+    "src/lib/",
+    "src/modules/",
+    "config/default.js"
+  ],
+  "scripts": {
+    "test": "node node_modules/jest/bin/jest --coverage",
+    "lint": "eslint lib src test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monotype/service-web-font-generator"
+  },
+  "author": "Monotype Imaging Inc.",
+  "license": "ISC",
+  "dependencies": {
+    "@monotype/module-wfs-subsetter": "^2.4.5",
+    "aws-sdk": "^2.1518.0",
+    "axios": "^1.6.2",
+    "bunyan": "^1.8.15",
+    "common-errors": "^1.2.0",
+    "fs-extra": "^11.2.0",
+    "http-status-codes": "^2.3.0",
+    "joi": "^17.11.0",
+    "lodash": "^4.17.21",
+    "sha256": "^0.2.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.55.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.0",
+    "eslint-plugin-smells": "^1.0.1",
+    "jest": "^29.7.0"
+  }
+}
